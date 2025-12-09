@@ -1,0 +1,65 @@
+{
+  "cli": {
+    "version": ">= 10.2.1"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://cbnjkarlolfuiotpvqce.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNibmprYXJsb2xmdWlvdHB2cWNlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjUxNjgxNzksImV4cCI6MjA4MDc0NDE3OX0.GRYcr0CkZRIgPNukWzT9wYK0DB4xeS-34_oSGHy1DPg",
+        "EXPO_PUBLIC_STRIPE_PUBLISHABLE_KEY": "pk_test_51RZH732cjvGn1cmSZeUYxQ3mxSFQOIGfJv5P0u8wJaKb7EKVCz7MqHPQBwVz2e4QXxJgv9kj0PYH3rDAP3u8ztaB00rJyC2GGh",
+        "EXPO_PUBLIC_STRIPE_MERCHANT_ID": "merchant.com.arcapp"
+      },
+      "ios": {
+        "simulator": true
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://cbnjkarlolfuiotpvqce.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNibmprYXJsb2xmdWlvdHB2cWNlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjUxNjgxNzksImV4cCI6MjA4MDc0NDE3OX0.GRYcr0CkZRIgPNukWzT9wYK0DB4xeS-34_oSGHy1DPg",
+        "EXPO_PUBLIC_STRIPE_PUBLISHABLE_KEY": "pk_test_51RZH732cjvGn1cmSZeUYxQ3mxSFQOIGfJv5P0u8wJaKb7EKVCz7MqHPQBwVz2e4QXxJgv9kj0PYH3rDAP3u8ztaB00rJyC2GGh",
+        "EXPO_PUBLIC_STRIPE_MERCHANT_ID": "merchant.com.arcapp"
+      },
+      "ios": {
+        "simulator": false
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "production": {
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://cbnjkarlolfuiotpvqce.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNibmprYXJsb2xmdWlvdHB2cWNlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjUxNjgxNzksImV4cCI6MjA4MDc0NDE3OX0.GRYcr0CkZRIgPNukWzT9wYK0DB4xeS-34_oSGHy1DPg",
+        "EXPO_PUBLIC_STRIPE_PUBLISHABLE_KEY": "pk_test_51RZH732cjvGn1cmSZeUYxQ3mxSFQOIGfJv5P0u8wJaKb7EKVCz7MqHPQBwVz2e4QXxJgv9kj0PYH3rDAP3u8ztaB00rJyC2GGh",
+        "EXPO_PUBLIC_STRIPE_MERCHANT_ID": "merchant.com.arcapp"
+      },
+      "ios": {
+        "simulator": false
+      },
+      "android": {
+        "buildType": "aab"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "your-apple-id@example.com",
+        "ascAppId": "your-asc-app-id",
+        "appleTeamId": "your-apple-team-id"
+      },
+      "android": {
+        "serviceAccountKeyPath": "./path-to-service-account-key.json",
+        "track": "internal"
+      }
+    }
+  }
+}
